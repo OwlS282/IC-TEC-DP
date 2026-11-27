@@ -67,7 +67,7 @@ function render() {
         div.innerHTML = `
           <strong>${curso.codigo}</strong><br>
           ${curso.nombre}
-          <div class="creditos">🎓 Créditos: ${curso.creditos}</div>
+          <div class="creditos">Créditos: ${curso.creditos}</div>
         `;
 
         /* Correquisitos (visual) */
