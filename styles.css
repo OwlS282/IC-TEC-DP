@@ -94,7 +94,7 @@ button {
 }
 
 .pendiente {
-  background: #e74c3c; /* rojo */
+  background: #3498db; /* azul */
   color: white;
   cursor: pointer;
 }
@@ -113,7 +113,7 @@ button {
 /* ===== COODEPENDIENTES ===== */
 
 .coodependiente {
-  border: 2px dashed #3498db;
+  border: 2px dashed #FFFFFF;
 }
 
 .coodependiente::before {
@@ -121,7 +121,7 @@ button {
   display: block;
   font-size: 11px;
   font-weight: bold;
-  color: #3498db;
+  color: #FFFFFF;
   margin-bottom: 4px;
 }
 
@@ -129,5 +129,5 @@ button {
 .correquisitos-texto {
   font-size: 11px;
   margin-top: 6px;
-  color: #00bfff;
+  color: #FFFFFF;
 }
